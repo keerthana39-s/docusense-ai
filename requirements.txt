@@ -1,0 +1,12 @@
+streamlit
+pymupdf
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+rank-bm25
+plotly
+fpdf2
+python-dotenv
