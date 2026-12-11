@@ -499,3 +499,12 @@ with tab_eval:
         m3.metric("Hallucination Rejection Rate", "100%")
 
         st.dataframe(eval_df, use_container_width=True)
+        st.sidebar.markdown("---")
+st.sidebar.markdown(
+    "<div style='text-align: center; color: #94a3b8; font-size: 0.85rem;'>"
+    "Built by <b>Keerthana S</b><br>"
+    "<a href='https://github.com/keerthana39-s/docusense-ai' target='_blank' style='color: #38bdf8; text-decoration: none;'>🔗 GitHub Repository</a>"
+    "</div>",
+    unsafe_allow_html=True,
+)
+        
